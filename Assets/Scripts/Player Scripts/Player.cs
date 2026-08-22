@@ -59,13 +59,7 @@ public class Player : MonoBehaviour
     {
 
     }
-    ////
-    /// Camera movement notes from watching mario 1-1 for a minute
-    /// Camera does not initially move until mario is about 40% across the screen from the left going right
-    /// while mario's x velocity = 0, or is blocked by some object, or is negative the camera does not move
-    /// otherwise the camera keeps mario about halfway through the screen x direction
-    /// does not allow backtracking, this might be changed to fit our gameplay. need to find appropiate threshold for that
-    /// could do a check for velocity.x being either - or + to indicate we are going backwards in the level that tells the camera which way to go.
+    
 
 
 }
